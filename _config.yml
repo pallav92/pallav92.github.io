@@ -1,0 +1,17 @@
+title: Pallav Srivastava
+description: Notes on Android engineering, building games on my own, and working with AI.
+url: https://pallav92.github.io
+permalink: /blog/:title/
+markdown: kramdown
+
+# Posts live in _posts/YYYY-MM-DD-title.md. Anything in _drafts/ is never published.
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md
+  - .claude

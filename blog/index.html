@@ -1,0 +1,30 @@
+---
+layout: default
+title: Writing
+description: Engineering notes from Pallav Srivastava on Android, building games on my own, and working with AI.
+---
+<div class="wrap">
+  <div class="blog-head">
+    <div class="sec-label"><b>✦</b> Writing</div>
+    <h1>Notes from <em>the build.</em></h1>
+    <p>What I learn shipping Android apps, at work and on my own: games, architecture, eleven years in the industry, and how I work with AI.</p>
+  </div>
+
+  <div class="post-list">
+    {% if site.posts.size > 0 %}
+      {% for post in site.posts %}
+      <a class="post-row" href="{{ post.url | relative_url }}">
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%-d %b %Y' }}</time>
+        <div>
+          <h2>{{ post.title }}</h2>
+          <p>{{ post.description }}</p>
+        </div>
+      </a>
+      {% endfor %}
+    {% else %}
+      <div class="post-row"><span class="soon">Coming soon</span><div><h2>What shipping apps on my own taught me</h2><p>Games in Jetpack Compose with no engine, the Play Store's closed-testing rules, and keeping test ads out of production.</p></div></div>
+      <div class="post-row"><span class="soon">Coming soon</span><div><h2>Eleven years of Android, five teams</h2><p>What an agency, a travel app, a logistics platform, a consumer platform and a bank each taught me.</p></div></div>
+      <div class="post-row"><span class="soon">Coming soon</span><div><h2>How I build apps with AI agents</h2><p>Instruction files, reusable skills, a second model for the grunt work, and the guardrails that keep it honest.</p></div></div>
+    {% endif %}
+  </div>
+</div>

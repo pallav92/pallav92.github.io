@@ -1,13 +1,16 @@
+---
+layout: null
+---
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pallav Srivastava — Staff Android Engineer</title>
-<meta name="description" content="Pallav Srivastava — Staff Engineer focused on Android platform, architecture and performance. 11+ years building mobile products used by 10M+ people.">
+<meta name="description" content="Pallav Srivastava — Staff Engineer focused on Android platform, architecture and performance. 11+ years building mobile products used by 25M+ people, plus seven apps of my own on Google Play.">
 <meta name="author" content="Pallav Srivastava">
 <meta property="og:title" content="Pallav Srivastava — Staff Android Engineer">
-<meta property="og:description" content="Android platform, architecture & performance. 11+ years, 10M+ users reached.">
+<meta property="og:description" content="Android platform, architecture & performance. 11+ years, 25M+ users reached.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://pallav92.github.io/">
 <meta name="theme-color" content="#0c0d0f">
@@ -159,7 +162,7 @@
 
   /* ---------- stats ---------- */
   .stats {
-    display: grid; grid-template-columns: repeat(6, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
     margin-top: 72px;
   }
   .stat { padding: 28px 18px 26px; border-right: 1px solid var(--line); }
@@ -188,20 +191,9 @@
   .card .ix { font-family: var(--mono); font-size: 12px; color: var(--ink-3); display: flex; justify-content: space-between; }
   .card h3 { font-family: var(--serif); font-weight: 400; font-size: 29px; line-height: 1.1; letter-spacing: -.01em; margin: 26px 0 12px; }
   .card p { color: var(--ink-2); font-size: 15px; margin: 0 0 22px; }
-  .card .metric { font-family: var(--serif); font-size: 50px; line-height: 1; letter-spacing: -.02em; color: var(--accent); margin-top: 18px; }
-  .card .metric small { font-family: var(--sans); font-size: 13px; color: var(--ink-3); letter-spacing: 0; margin-left: 6px; }
   .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
   .tag { font-family: var(--mono); font-size: 11.5px; padding: 5px 10px; border-radius: 999px; background: var(--bg-soft); color: var(--ink-2); border: 1px solid var(--line); }
 
-  /* perf bars */
-  .bars { display: grid; gap: 14px; margin: 6px 0 22px; }
-  .bar-row { font-size: 13px; color: var(--ink-2); }
-  .bar-row .lbl { display: flex; justify-content: space-between; margin-bottom: 6px; }
-  .bar-row .lbl b { font-family: var(--mono); font-weight: 500; color: var(--accent); }
-  .track { height: 8px; border-radius: 999px; background: var(--bg-soft); overflow: hidden; position: relative; }
-  .track .before { position: absolute; inset: 0; background: var(--line); }
-  .track .after { position: absolute; inset: 0 auto 0 0; width: 0; background: var(--accent); border-radius: 999px; transition: width 1.4s cubic-bezier(.2,.8,.2,1) .2s; }
-  .in .track .after { width: var(--w); }
 
   /* surfaces */
   .surfaces { display: flex; gap: 10px; align-items: end; margin: 4px 0 22px; height: 64px; }
@@ -212,57 +204,54 @@
   .dev.phone { width: 30px; height: 56px; border-radius: 7px; }
   .dev::before { content: ""; position: absolute; inset: 4px; border-radius: 3px; background: linear-gradient(135deg, var(--accent-soft), transparent); }
 
-  /* ---------- featured project ---------- */
-  .feature {
-    display: grid; grid-template-columns: 1.1fr .9fr; gap: 0; background: var(--bg-elev); border: 1px solid var(--line);
-    border-radius: 26px; overflow: hidden;
+  /* ---------- more apps ---------- */
+  .apps { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .app {
+    background: var(--bg-elev); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px 26px 24px;
+    display: flex; flex-direction: column; transition: transform .35s cubic-bezier(.2,.8,.2,1), border-color .3s, box-shadow .35s;
   }
-  .feature-copy { padding: 54px 52px; display: flex; flex-direction: column; }
-  .pill { align-self: flex-start; font-family: var(--mono); font-size: 12px; padding: 6px 12px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
-  .feature h3 { font-family: var(--serif); font-weight: 400; font-size: clamp(44px, 5.4vw, 70px); line-height: .98; letter-spacing: -.025em; margin: 22px 0 6px; }
-  .feature .subtitle { font-family: var(--serif); font-style: italic; font-size: 24px; color: var(--ink-2); margin: 0 0 22px; }
-  .feature p.body { color: var(--ink-2); margin: 0 0 26px; max-width: 480px; }
-  .play-badge { display: inline-block; margin: -12px 0 -12px -12px; transition: transform .2s ease; }
-  .play-badge:hover { transform: translateY(-2px); }
-  .play-badge img { display: block; height: 80px; width: auto; }
-  .pillars { list-style: none; margin: 0 0 30px; padding: 0; display: grid; gap: 12px; }
-  .pillars li { display: flex; gap: 12px; align-items: flex-start; font-size: 15px; }
-  .pillars svg { flex: none; width: 20px; height: 20px; color: var(--accent); margin-top: 2px; }
-  .feature-visual {
-    position: relative; background:
-      radial-gradient(circle at 30% 20%, var(--glow), transparent 60%),
-      linear-gradient(160deg, var(--bg-soft), var(--bg));
-    display: grid; place-items: center; padding: 48px 24px; border-left: 1px solid var(--line); min-height: 520px;
+  .app:hover { transform: translateY(-4px); border-color: var(--ink-3); box-shadow: var(--shadow); }
+  .app-head { display: flex; align-items: center; gap: 16px; margin-bottom: 18px; }
+  .app-icon { flex: none; width: 64px; height: 64px; border-radius: 16px; border: 1px solid var(--line); background: var(--bg-soft); }
+  .app-kicker { font-family: var(--mono); font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+  .app h3 { font-family: var(--serif); font-weight: 400; font-size: 30px; line-height: 1.05; letter-spacing: -.01em; margin: 4px 0 0; }
+  .app h3 em { font-style: italic; color: var(--ink-2); font-size: 20px; margin-left: 4px; }
+  .app p { color: var(--ink-2); font-size: 15px; margin: 0 0 22px; }
+  .app-foot { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+  .app-foot .tags { margin: 0; }
+  .play-link {
+    display: inline-flex; align-items: center; gap: 8px; font-size: 13.5px; font-weight: 500; padding: 8px 14px; border-radius: 999px;
+    border: 1px solid var(--line); background: var(--bg); color: var(--ink); white-space: nowrap; transition: border-color .2s, background .2s;
   }
-  .phone {
-    width: 250px; height: 510px; border-radius: 40px; background: #0c0d0f; padding: 10px; box-shadow: 0 40px 80px -30px rgba(0,0,0,.5), 0 0 0 1.5px #2a2b31;
-    transform: rotate(-4deg); transition: transform .6s cubic-bezier(.2,.8,.2,1);
+  .play-link:hover { border-color: var(--ink-3); background: var(--bg-soft); }
+  .play-link svg { width: 15px; height: 15px; }
+  .app-more { border-style: dashed; background: transparent; justify-content: center; }
+  .app-more h3 { margin: 6px 0 12px; }
+  .app-more:hover .play-link { border-color: var(--ink-3); background: var(--bg-soft); }
+
+  /* ---------- ai ---------- */
+  .ai { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0; border-top: 1px solid var(--line); }
+  .ai-item { display: grid; grid-template-columns: 64px 1fr; gap: 18px; padding: 34px 34px 34px 0; border-bottom: 1px solid var(--line); }
+  .ai-item:nth-child(2n) { padding: 34px 0 34px 34px; border-left: 1px solid var(--line); }
+  .ai-item .num { font-family: var(--serif); font-style: italic; font-size: 46px; line-height: 1; color: var(--accent); }
+  .ai-item h3 { font-family: var(--serif); font-weight: 400; font-size: 28px; line-height: 1.1; letter-spacing: -.01em; margin: 4px 0 10px; }
+  .ai-item p { color: var(--ink-2); font-size: 15.5px; margin: 0; }
+  .ai-item code { font-family: var(--mono); font-size: 13px; background: var(--bg-soft); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; }
+  .ai-foot { margin-top: 26px; color: var(--ink-2); font-size: 15px; }
+  .ai-foot a, .writing-more { color: var(--ink); border-bottom: 1px solid var(--accent); }
+
+  /* ---------- writing ---------- */
+  .posts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .post-card {
+    background: var(--bg-elev); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; display: flex; flex-direction: column;
+    transition: transform .35s cubic-bezier(.2,.8,.2,1), border-color .3s, box-shadow .35s;
   }
-  .feature:hover .phone { transform: rotate(0) translateY(-6px); }
-  .screen { width: 100%; height: 100%; border-radius: 31px; background: #f7f5ef; color: #15161a; overflow: hidden; padding: 34px 18px 18px; position: relative; font-family: var(--sans); }
-  .screen .notch { position: absolute; top: 10px; left: 50%; transform: translateX(-50%); width: 76px; height: 20px; border-radius: 12px; background: #0c0d0f; }
-  .screen .hello { font-size: 11px; color: #7c7e87; }
-  .screen .bal { font-family: var(--serif); font-size: 34px; letter-spacing: -.02em; line-height: 1.1; margin: 2px 0 2px; }
-  .screen .chip { display: inline-flex; gap: 5px; align-items: center; font-size: 9.5px; padding: 3px 8px; border-radius: 999px; background: #e3eed4; color: #3d7a1f; font-weight: 500; }
-  .screen .chart { display: flex; align-items: end; gap: 7px; height: 92px; margin: 18px 0 14px; padding: 12px 10px 10px; background: #fff; border-radius: 14px; }
-  .screen .chart i { flex: 1; border-radius: 4px 4px 2px 2px; background: #dedad0; }
-  .screen .chart i.hi { background: #3d7a1f; }
-  .screen .row { display: flex; align-items: center; gap: 10px; padding: 9px 10px; background: #fff; border-radius: 12px; margin-bottom: 7px; font-size: 11px; }
-  .screen .row .ic { width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; font-size: 13px; }
-  .screen .row .grow { flex: 1; }
-  .screen .row .grow small { display: block; color: #7c7e87; font-size: 9.5px; }
-  .screen .row b { font-weight: 600; font-size: 11px; }
-  .screen .meter { height: 4px; background: #eeebe3; border-radius: 9px; margin-top: 4px; overflow: hidden; }
-  .screen .meter i { display: block; height: 100%; background: #3d7a1f; border-radius: 9px; }
-  .float-badge {
-    position: absolute; right: 8%; top: 14%; background: var(--bg-elev); border: 1px solid var(--line); border-radius: 14px;
-    padding: 12px 14px; display: flex; gap: 10px; align-items: center; box-shadow: var(--shadow); font-size: 13px; font-weight: 500;
-    animation: float 6s ease-in-out infinite;
-  }
-  .float-badge.b2 { right: auto; left: 7%; top: auto; bottom: 14%; animation-delay: -3s; }
-  .float-badge svg { width: 18px; height: 18px; color: var(--accent); }
-  .float-badge small { display: block; font-weight: 400; color: var(--ink-3); font-size: 11.5px; }
-  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+  a.post-card:hover { transform: translateY(-4px); border-color: var(--ink-3); box-shadow: var(--shadow); }
+  .post-card.soon { border-style: dashed; background: transparent; }
+  .post-card .when { font-family: var(--mono); font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-3); }
+  .post-card h3 { font-family: var(--serif); font-weight: 400; font-size: 27px; line-height: 1.12; letter-spacing: -.01em; margin: 18px 0 10px; }
+  .post-card p { color: var(--ink-2); font-size: 15px; margin: 0; }
+  .writing-more { display: inline-block; margin-top: 28px; font-size: 15px; font-weight: 500; }
 
   /* ---------- experience ---------- */
   .xp { border-top: 1px solid var(--line); }
@@ -293,9 +282,9 @@
   .skill h4 svg { width: 18px; height: 18px; color: var(--accent); }
   .skill .chips { display: flex; flex-wrap: wrap; gap: 7px; }
   .skill .chips span { font-size: 14px; padding: 6px 12px; border-radius: 10px; background: var(--bg-soft); color: var(--ink); }
-  .skill.highlight { background: var(--ink); color: var(--bg); border-color: var(--ink); }
-  .skill.highlight h4 { color: color-mix(in srgb, var(--bg) 60%, transparent); }
-  .skill.highlight .chips span { background: color-mix(in srgb, var(--bg) 12%, transparent); color: var(--bg); }
+  .skill.highlight { border-color: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); }
+  .skill.highlight h4 { color: var(--accent); }
+  .skill.highlight .chips span { background: var(--accent-soft); }
 
   /* marquee */
   .marquee { margin-top: 70px; overflow: hidden; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 22px 0;
@@ -326,20 +315,15 @@
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
     .reveal { opacity: 1; transform: none; }
-    .track .after { width: var(--w); }
   }
 
   /* ---------- responsive ---------- */
   @media (max-width: 1000px) {
     .hero-grid { grid-template-columns: 1fr; gap: 48px; }
     .code-card { max-width: 520px; }
-    .stats { grid-template-columns: repeat(3, 1fr); }
-    .stat:nth-child(3) { border-right: 0; }
-    .stat:nth-child(-n+3) { border-bottom: 1px solid var(--line); }
     .card, .card.wide { grid-column: span 3; }
-    .feature { grid-template-columns: 1fr; }
-    .feature-visual { border-left: 0; border-top: 1px solid var(--line); min-height: 480px; }
     .skills { grid-template-columns: 1fr 1fr; }
+    .posts { grid-template-columns: 1fr; }
   }
   @media (max-width: 720px) {
     .wrap { padding: 0 16px; }
@@ -351,21 +335,21 @@
     .stats { grid-template-columns: 1fr 1fr; margin-top: 48px; }
     .stat { border-right: 1px solid var(--line) !important; border-bottom: 1px solid var(--line); padding: 22px 14px; }
     .stat:nth-child(2n) { border-right: 0 !important; }
-    .stat:nth-last-child(-n+2) { border-bottom: 0; }
+    .stat:last-child { grid-column: 1 / -1; border-bottom: 0; border-right: 0 !important; }
     section { padding-top: 80px; }
     .sec-head { margin-bottom: 32px; }
     .cards { grid-template-columns: 1fr; }
     .card, .card.wide { grid-column: auto; }
-    .feature-copy { padding: 34px 22px; }
-    .feature-visual { min-height: 440px; padding: 36px 10px; }
-    .phone { width: 220px; height: 450px; }
-    .float-badge { font-size: 12px; padding: 10px 12px; right: 4%; }
-    .float-badge.b2 { left: 4%; }
+    .apps { grid-template-columns: 1fr; }
+    .app { padding: 24px 20px 20px; }
     .xp-item { grid-template-columns: 1fr; gap: 10px; padding: 30px 0; }
     .xp-when { padding-top: 0; }
     .xp-when .loc { display: inline; margin: 0 0 0 8px; }
     .xp-co h3 { font-size: 30px; }
     .skills { grid-template-columns: 1fr; }
+    .ai { grid-template-columns: 1fr; }
+    .ai-item, .ai-item:nth-child(2n) { padding: 26px 0; border-left: 0; grid-template-columns: 48px 1fr; gap: 12px; }
+    .ai-item .num { font-size: 38px; }
     .marquee-track span { font-size: 26px; }
     .contact { padding-top: 96px; }
   }
@@ -385,7 +369,8 @@
       <a href="#work">Impact</a>
       <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
+      <a href="#ai">AI</a>
+      <a href="/blog/">Writing</a>
       <a href="#contact" class="keep">Contact</a>
       <button class="icon-btn" id="themeBtn" aria-label="Toggle color theme">
         <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -405,7 +390,7 @@
           <h1 class="hero-title reveal d1">I build Android platforms that <em>scale</em> to millions.</h1>
           <p class="hero-sub reveal d2">
             Engineering leader with <strong>11+ years</strong> building mobile platforms across phone, tablet and TV —
-            leading multi-team execution, modernizing architecture, and shipping products to <strong>10M+ users</strong> worldwide.
+            leading multi-team execution, modernizing architecture, and shipping products to <strong>25M+ users</strong> worldwide.
           </p>
           <div class="cta-row reveal d3">
             <a class="btn primary" href="#work">See my work
@@ -418,7 +403,8 @@
             <div class="code-head"><i></i><i></i><i></i><span>Pallav.kt</span></div>
 <pre class="code"><span class="k">object</span> <span class="t">Pallav</span> : <span class="t">StaffEngineer</span> {
   <span class="k">override val</span> <span class="p">experience</span> = <span class="n">11</span>.years
-  <span class="k">override val</span> <span class="p">reach</span> = <span class="n">10_000_000</span>.users
+  <span class="k">override val</span> <span class="p">reach</span> = <span class="n">25_000_000</span>.users
+  <span class="k">override val</span> <span class="p">shipped</span> = <span class="n">7</span>.apps <span class="c">// all solo</span>
   <span class="k">override val</span> <span class="p">surfaces</span> = setOf(
     <span class="t">Phone</span>, <span class="t">Tablet</span>, <span class="t">TV</span>
   )
@@ -436,11 +422,10 @@
 
       <div class="stats reveal">
         <div class="stat"><b data-count="11" data-suffix="+">11+</b><span>Years building for Android</span></div>
-        <div class="stat"><b data-count="10" data-suffix="M+">10M+</b><span>Users reached by apps I've shipped</span></div>
-        <div class="stat"><b data-count="5.7" data-suffix="M+">5.7M+</b><span>Devices running GlanceAI</span></div>
-        <div class="stat"><b data-count="48" data-suffix="%">48%</b><span>Memory reduction delivered</span></div>
-        <div class="stat"><b data-count="20" data-suffix="%">20%</b><span>APK size cut</span></div>
-        <div class="stat"><b data-count="8" data-suffix="">8</b><span>Engineers led in an Android org</span></div>
+        <div class="stat"><b data-count="25" data-suffix="M+">25M+</b><span>Users reached by apps I've shipped</span></div>
+        <div class="stat"><b data-count="7" data-suffix="">7</b><span>Apps of my own, live on Google Play</span></div>
+        <div class="stat"><b data-count="8" data-suffix="">8</b><span>More apps in the works</span></div>
+        <div class="stat"><b data-count="5" data-suffix="">5</b><span>Teams, from agency to fintech</span></div>
       </div>
     </div>
   </div>
@@ -451,66 +436,61 @@
       <div class="sec-head">
         <div>
           <div class="sec-label reveal"><b>01</b> — Selected impact</div>
-          <h2 class="reveal d1">Work that moved <em>the platform</em>, not just the feature.</h2>
+          <h2 class="reveal d1">A highlight from <em>every team.</em></h2>
         </div>
-        <p class="sec-note reveal d2">A few of the systems I've architected and led, from monolith migrations to monetization infrastructure.</p>
+        <p class="sec-note reveal d2">From client apps at an agency to travel, logistics, consumer platforms and banking, plus the apps I now build on my own.</p>
       </div>
 
       <div class="cards">
         <article class="card wide reveal">
-          <div class="ix"><span>GLANCE · INMOBI</span><span>2021 — 2026</span></div>
-          <h3>GlanceAI: from monolith to a multi-module platform</h3>
-          <p>Owned the technical strategy and end-to-end roadmap. Re-architected the app into a multi-module platform with a Gradle build graph, unlocking build velocity and parallel team ownership.</p>
-          <div class="metric">5.7M+<small>devices globally</small></div>
-          <div class="tags" style="margin-top:22px"><span class="tag">Modularization</span><span class="tag">Gradle</span><span class="tag">Platform SDK</span><span class="tag">Compose</span></div>
-        </article>
-
-        <article class="card wide reveal d1">
-          <div class="ix"><span>PERFORMANCE</span><span>GLANCE</span></div>
-          <h3>Leaner, faster, smaller</h3>
-          <p>Profiled and reworked hot paths across the app to deliver measurable wins for low-end devices.</p>
-          <div class="bars">
-            <div class="bar-row"><div class="lbl"><span>Memory footprint</span><b>−48%</b></div><div class="track"><div class="before"></div><div class="after" style="--w:52%"></div></div></div>
-            <div class="bar-row"><div class="lbl"><span>APK size</span><b>−20%</b></div><div class="track"><div class="before"></div><div class="after" style="--w:80%"></div></div></div>
-          </div>
-          <div class="tags"><span class="tag">Memory</span><span class="tag">APK size</span><span class="tag">Baseline Profiles</span></div>
-        </article>
-
-        <article class="card reveal">
-          <div class="ix"><span>MONETIZATION</span><span>02</span></div>
-          <h3>Ads infrastructure from the ground up</h3>
-          <p>Designed monetization infrastructure on VAST and OpenRTB, opening new revenue channels for the platform.</p>
-          <div class="tags"><span class="tag">VAST</span><span class="tag">OpenRTB</span></div>
-        </article>
-
-        <article class="card reveal d1">
-          <div class="ix"><span>MULTI-SURFACE</span><span>03</span></div>
-          <h3>One product, every screen</h3>
-          <div class="surfaces" aria-hidden="true"><div class="dev tv"></div><div class="dev tab"></div><div class="dev phone"></div></div>
-          <p>Led OEM integrations to launch Glance on Mobile, TV and Tablet, with 16+ global demos at MWC, NAB and Waves.</p>
-          <div class="tags"><span class="tag">Android TV</span><span class="tag">Leanback</span><span class="tag">Flavors</span></div>
-        </article>
-
-        <article class="card reveal d2">
-          <div class="ix"><span>PARTNERSHIPS</span><span>04</span></div>
-          <h3>SDK integrations with Google &amp; Airtel</h3>
-          <p>Drove strategic platform partnerships for SDK-level integrations built for long-term reliability.</p>
-          <div class="tags"><span class="tag">SDK design</span><span class="tag">OEM</span></div>
-        </article>
-
-        <article class="card wide reveal">
-          <div class="ix"><span>BLACKBUCK</span><span>2018 — 2021</span></div>
-          <h3>Trusted identity for India's trucking network</h3>
-          <p>Architected a Truecaller-style verification SDK and folded a standalone app into a modular SDK, across logistics apps that scaled to 5M+ installs.</p>
-          <div class="tags"><span class="tag">Identity SDK</span><span class="tag">Modular SDK</span><span class="tag">5M+ installs</span></div>
-        </article>
-
-        <article class="card wide reveal d1">
           <div class="ix"><span>ASPORA</span><span>2026</span></div>
           <h3>Banking for the global Indian</h3>
           <p>Led Android engineering for NRE/NRO banking, driving architecture and delivery while cutting build times and improving cold-start performance.</p>
           <div class="tags"><span class="tag">Fintech</span><span class="tag">Cold start</span><span class="tag">Build speed</span></div>
         </article>
+
+        <article class="card wide reveal d1">
+          <div class="ix"><span>GLANCE · INMOBI</span><span>2021 — 2026</span></div>
+          <h3>GlanceAI: from monolith to platform</h3>
+          <p>Owned the technical strategy and roadmap. Re-architected the app into a multi-module platform on a Gradle build graph, built ads infrastructure on VAST and OpenRTB, and slimmed memory and APK size for low-end devices.</p>
+          <div class="tags"><span class="tag">Modularization</span><span class="tag">VAST · OpenRTB</span><span class="tag">Performance</span></div>
+        </article>
+
+        <article class="card reveal">
+          <div class="ix"><span>GLANCE · INMOBI</span><span>MULTI-SURFACE</span></div>
+          <h3>One product, every screen</h3>
+          <div class="surfaces" aria-hidden="true"><div class="dev tv"></div><div class="dev tab"></div><div class="dev phone"></div></div>
+          <p>Led OEM integrations to launch Glance on Mobile, TV and Tablet, with showcases at MWC, NAB and Waves.</p>
+          <div class="tags"><span class="tag">Android TV</span><span class="tag">OEM</span></div>
+        </article>
+
+        <article class="card reveal d1">
+          <div class="ix"><span>BLACKBUCK</span><span>2018 — 2021</span></div>
+          <h3>Trusted identity for India's trucking network</h3>
+          <p>Architected a Truecaller-style verification SDK and folded a standalone app into a modular SDK, across logistics apps with 5M+ installs.</p>
+          <div class="tags"><span class="tag">Identity SDK</span><span class="tag">Modular SDK</span></div>
+        </article>
+
+        <article class="card reveal d2">
+          <div class="ix"><span>YATRA</span><span>2017 — 2018</span></div>
+          <h3>Booking flows at travel scale</h3>
+          <p>Owned the Flights and Hotels booking flows in an app with 10M+ installs, moved it from MVP to MVVM, and shipped UX changes that lifted engagement and referrals.</p>
+          <div class="tags"><span class="tag">Travel</span><span class="tag">MVVM</span></div>
+        </article>
+
+        <article class="card wide reveal">
+          <div class="ix"><span>ALGOWORKS</span><span>2015 — 2017</span></div>
+          <h3>Six apps, six different clients</h3>
+          <p>Where I learned to ship: six production Android apps across very different client domains, each with its own users, deadlines and constraints.</p>
+          <div class="tags"><span class="tag">Client delivery</span><span class="tag">6 apps shipped</span></div>
+        </article>
+
+        <a class="card wide reveal d1" href="#projects">
+          <div class="ix"><span>INDEPENDENT</span><span>NOW</span></div>
+          <h3>Seven apps, one engineer</h3>
+          <p>Games, kids' apps and a finance tracker, each taken from idea to Google Play on my own: design, architecture, code, store listing and release, with AI agents as my team.</p>
+          <div class="tags"><span class="tag">Indie</span><span class="tag">Games</span><span class="tag">AI-assisted</span></div>
+        </a>
       </div>
     </div>
   </section>
@@ -520,48 +500,147 @@
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <div class="sec-label reveal"><b>02</b> — Side project</div>
+          <div class="sec-label reveal"><b>02</b> — Side projects</div>
           <h2 class="reveal d1">Things I build <em>for myself.</em></h2>
         </div>
-        <p class="sec-note reveal d2">Where I try new stacks end to end, from architecture to Play Store release.</p>
+        <p class="sec-note reveal d2">Seven apps live on Google Play, each built solo end to end: design, architecture, code and release.</p>
       </div>
 
-      <article class="feature reveal">
-        <div class="feature-copy">
-          <span class="pill">Live on Google Play · 2026</span>
-          <h3>WiMM</h3>
-          <p class="subtitle">Where is my Money</p>
-          <p class="body">A privacy-first personal finance and budgeting app. Your financial data stays on your device, where it belongs.</p>
-          <ul class="pillars">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span><strong>Private by design</strong>: all financial data is stored locally on-device</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg><span><strong>Offline-first</strong>, modular architecture</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg><span>Built with <strong>Jetpack Compose + Kotlin Multiplatform</strong></span></li>
-          </ul>
-          <div class="tags" style="margin:0 0 30px"><span class="tag">Compose</span><span class="tag">KMP</span><span class="tag">Koin</span><span class="tag">Ktor</span><span class="tag">Offline-first</span></div>
-          <div class="cta-row" style="margin-top:auto">
-            <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.wimm.app" target="_blank" rel="noopener">
-              <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="646" height="250"></a>
+      <div class="apps">
+        <article class="app reveal">
+          <div class="app-head">
+            <img class="app-icon" src="assets/apps/wimm.png" alt="" width="64" height="64" loading="lazy">
+            <div><div class="app-kicker">Finance</div><h3>WiMM <em>Where is my Money</em></h3></div>
           </div>
-        </div>
-        <div class="feature-visual" aria-hidden="true">
-          <div class="phone">
-            <div class="screen">
-              <div class="notch"></div>
-              <div class="hello">This month</div>
-              <div class="bal">₹42,180</div>
-              <span class="chip">● On-device only</span>
-              <div class="chart">
-                <i style="height:40%"></i><i style="height:62%"></i><i style="height:48%"></i><i style="height:80%" class="hi"></i><i style="height:55%"></i><i style="height:35%"></i><i style="height:66%"></i>
-              </div>
-              <div class="row"><div class="ic" style="background:#fdf0dc">🍜</div><div class="grow">Food &amp; dining<small>62% of budget</small><div class="meter"><i style="width:62%"></i></div></div><b>₹8,400</b></div>
-              <div class="row"><div class="ic" style="background:#e3eed4">🚆</div><div class="grow">Travel<small>34% of budget</small><div class="meter"><i style="width:34%"></i></div></div><b>₹3,150</b></div>
-              <div class="row"><div class="ic" style="background:#e6e4f7">🏠</div><div class="grow">Home<small>88% of budget</small><div class="meter"><i style="width:88%"></i></div></div><b>₹21,000</b></div>
-            </div>
+          <p>A privacy-first expense tracker and budgeting app. Every number stays on your device, never on a server, so you can see where your money goes without handing it to anyone else. Built offline-first, with the core logic shared through Kotlin Multiplatform.</p>
+          <div class="app-foot">
+            <div class="tags"><span class="tag">Compose</span><span class="tag">KMP</span><span class="tag">Offline-first</span></div>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.wimm.app" target="_blank" rel="noopener">Google Play
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
           </div>
-          <div class="float-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><div>Stored on-device<small>your data, your device</small></div></div>
-          <div class="float-badge b2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/></svg><div>Kotlin Multiplatform<small>shared core logic</small></div></div>
+        </article>
+
+        <article class="app reveal d1">
+          <div class="app-head">
+            <img class="app-icon" src="assets/apps/doves.png" alt="" width="64" height="64" loading="lazy">
+            <div><div class="app-kicker">Social · Cozy game</div><h3>Doves <em>Letters &amp; Pen Pals</em></h3></div>
+          </div>
+          <p>A cozy, anonymous pen-pal game about writing real letters and sending them the slow way. Press a wax seal and release a carrier dove that flies in real time, from a few hours to four days. Catch strangers' doves passing overhead, read their letters, and write back.</p>
+          <div class="app-foot">
+            <div class="tags"><span class="tag">Compose</span><span class="tag">Supabase Realtime</span><span class="tag">Koin</span></div>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.doves.app" target="_blank" rel="noopener">Google Play
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          </div>
+        </article>
+
+        <article class="app reveal">
+          <div class="app-head">
+            <img class="app-icon" src="assets/apps/drawonme.png" alt="" width="64" height="64" loading="lazy">
+            <div><div class="app-kicker">Kids · Creativity</div><h3>Draw On Me</h3></div>
+          </div>
+          <p>A cheerful coloring, drawing and tracing studio for young artists. Every one of its 50+ pages works two ways: paint-by-number to practise matching numbers and colors, or free mode with a bucket and crayon. Add step-by-step drawing lessons and a fridge door to show off the results.</p>
+          <div class="app-foot">
+            <div class="tags"><span class="tag">Compose Canvas</span><span class="tag">Tap-to-fill</span></div>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.draw.onme" target="_blank" rel="noopener">Google Play
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          </div>
+        </article>
+
+        <article class="app reveal d1">
+          <div class="app-head">
+            <img class="app-icon" src="assets/apps/toddlearn.png" alt="" width="64" height="64" loading="lazy">
+            <div><div class="app-kicker">Kids · Education</div><h3>Toddlearn <em>Kids Math</em></h3></div>
+          </div>
+          <p>Math practice dressed up as a wizard's adventure: solve sums to cast spells and guide Pip down the tower, one step ahead of Ignis the Dragon. Four learning stages grow with your child, from visual counting at 2 to times tables at 10, with voice feedback along the way.</p>
+          <div class="app-foot">
+            <div class="tags"><span class="tag">Compose</span><span class="tag">Text-to-speech</span><span class="tag">Play Billing</span></div>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.pallav.toddlearn" target="_blank" rel="noopener">Google Play
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          </div>
+        </article>
+
+        <article class="app reveal">
+          <div class="app-head">
+            <img class="app-icon" src="assets/apps/traffiq.png" alt="" width="64" height="64" loading="lazy">
+            <div><div class="app-kicker">Puzzle</div><h3>TraffiQ <em>Car Jam</em></h3></div>
+          </div>
+          <p>A color-matching traffic puzzle. Tap cars out of the jam, park them at the station and board the commuters who match, before your bays fill up and the city locks into gridlock. 200 levels across five cities, from Tokyo to Mumbai, with Classic, Rush Hour and Emergency modes.</p>
+          <div class="app-foot">
+            <div class="tags"><span class="tag">Compose</span><span class="tag">Level design</span><span class="tag">Crashlytics</span></div>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.traffiq.app" target="_blank" rel="noopener">Google Play
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          </div>
+        </article>
+
+        <article class="app reveal d1">
+          <div class="app-head">
+            <img class="app-icon" src="assets/apps/torpedos.png" alt="" width="64" height="64" loading="lazy">
+            <div><div class="app-kicker">Arcade</div><h3>Torpedos <em>Boat Dodge</em></h3></div>
+          </div>
+          <p>A one-thumb arcade dodger. Homing torpedoes chase your little boat across the sea: turn hard at the last second so they sail past, or trick them into smashing into each other for combo points. Five boats to unlock, each with its own handling.</p>
+          <div class="app-foot">
+            <div class="tags"><span class="tag">Compose Canvas</span><span class="tag">Homing AI</span><span class="tag">One-thumb</span></div>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.torpedos.app" target="_blank" rel="noopener">Google Play
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          </div>
+        </article>
+
+        <article class="app reveal">
+          <div class="app-head">
+            <img class="app-icon" src="assets/apps/twothumbs.png" alt="" width="64" height="64" loading="lazy">
+            <div><div class="app-kicker">Arcade</div><h3>Two Thumbs <em>Dual Lane Dodge</em></h3></div>
+          </div>
+          <p>A fast arcade game that splits your brain in two. Each thumb steers a glowing dot in its own lane while obstacles rain down on both; lift either thumb and the run is over. Endless levels across ten neon worlds, plus a daily challenge that's the same for every player.</p>
+          <div class="app-foot">
+            <div class="tags"><span class="tag">Compose Canvas</span><span class="tag">Multi-touch</span><span class="tag">Daily seed</span></div>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.twothumbs.app" target="_blank" rel="noopener">Google Play
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          </div>
+        </article>
+
+        <a class="app app-more reveal d1" href="https://play.google.com/store/apps/developer?id=Pallav+Srivastava" target="_blank" rel="noopener">
+          <div class="app-kicker">Developer page</div>
+          <h3>See them all <em>on Google Play</em></h3>
+          <p>Every app I've shipped, in one place. More are in testing and on the way.</p>
+          <div class="app-foot"><span class="play-link">Open Google Play <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI -->
+  <section id="ai">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="sec-label reveal"><b>03</b> — How I build</div>
+          <h2 class="reveal d1">AI does the typing. <em>I'm still the engineer.</em></h2>
         </div>
-      </article>
+        <p class="sec-note reveal d2">How I take apps from idea to Google Play on my own without lowering the bar. About half of the 800+ commits across my own apps were written together with Claude Code.</p>
+      </div>
+
+      <div class="ai">
+        <div class="ai-item reveal">
+          <span class="num">1</span>
+          <div><h3>Rules the agent reads first</h3>
+          <p>Each project carries instruction files (<code>CLAUDE.md</code>, <code>AGENTS.md</code>) with its architecture, conventions and release steps, so an agent works the way the codebase expects. It's the same skill as onboarding an engineer.</p></div>
+        </div>
+        <div class="ai-item reveal d1">
+          <span class="num">2</span>
+          <div><h3>Repeated work becomes a skill</h3>
+          <p>Anything I explain twice becomes a reusable skill, like drafting the Play Store's production-access answers from an app's real testing history, specific and true.</p></div>
+        </div>
+        <div class="ai-item reveal">
+          <span class="num">3</span>
+          <div><h3>The right model for the job</h3>
+          <p>Bulky, well-specified work like boilerplate, tests and docs goes to a second agent on Gemini. Claude writes the brief and reviews the result. Design and tricky debugging stay with the stronger model, and with me.</p></div>
+        </div>
+        <div class="ai-item reveal d1">
+          <span class="num">4</span>
+          <div><h3>Guardrails, not trust</h3>
+          <p>Builds refuse to make a release without naming the Play track, so test ads can never reach production. The build, the tests and a real phone are the judges, and I read every diff.</p></div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -570,7 +649,7 @@
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <div class="sec-label reveal"><b>03</b> — Experience</div>
+          <div class="sec-label reveal"><b>04</b> — Experience</div>
           <h2 class="reveal d1">Eleven years, <em>five teams.</em></h2>
         </div>
         <p class="sec-note reveal d2">From client delivery to platform leadership: a career spent making Android codebases scale.</p>
@@ -596,11 +675,11 @@
             <div class="xp-co"><h3>Glance — InMobi Group</h3></div>
             <div class="xp-role">Senior Technical Lead — SDE 4</div>
             <ul>
-              <li>Owned technical strategy and the end-to-end roadmap for <strong>GlanceAI</strong>, scaling to <strong>5.7M+ devices</strong>.</li>
+              <li>Owned technical strategy and the end-to-end roadmap for <strong>GlanceAI</strong>.</li>
               <li>Led an <strong>8-member Android org</strong> across architecture, delivery, hiring, mentorship and engineering standards.</li>
               <li>Architected the migration from monolith to a <strong>multi-module platform</strong> with a Gradle build graph.</li>
               <li>Designed monetization infrastructure on <strong>VAST + OpenRTB</strong>.</li>
-              <li>Delivered <strong>48% memory reduction</strong> and <strong>20% APK size reduction</strong>.</li>
+              <li>Cut the app's <strong>memory footprint</strong> and <strong>APK size</strong> for low-end devices.</li>
               <li>Drove SDK-level partnerships with <strong>Google and Airtel</strong>.</li>
             </ul>
             <div class="xp-more" id="glance-more">
@@ -663,7 +742,7 @@
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <div class="sec-label reveal"><b>04</b> — Toolkit</div>
+          <div class="sec-label reveal"><b>05</b> — Toolkit</div>
           <h2 class="reveal d1">The stack I <em>reach for.</em></h2>
         </div>
         <p class="sec-note reveal d2">B.Tech in Computer Science, Inderprastha Engineering College (2011–2015).</p>
@@ -705,10 +784,40 @@
     </div>
   </section>
 
+  <!-- WRITING -->
+  <section id="writing">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="sec-label reveal"><b>06</b> — Writing</div>
+          <h2 class="reveal d1">Notes from <em>the build.</em></h2>
+        </div>
+        <p class="sec-note reveal d2">On building games on my own, eleven years in Android, and working with AI.</p>
+      </div>
+
+      <div class="posts">
+        {%- if site.posts.size > 0 %}
+        {%- for post in site.posts limit: 3 %}
+        <a class="post-card reveal" href="{{ post.url | relative_url }}">
+          <span class="when">{{ post.date | date: '%-d %b %Y' }}</span>
+          <h3>{{ post.title }}</h3>
+          <p>{{ post.description }}</p>
+        </a>
+        {%- endfor %}
+        {%- else %}
+        <div class="post-card soon reveal"><span class="when">Coming soon</span><h3>What shipping apps on my own taught me</h3><p>Games in Compose with no engine, the Play Store's closed-testing rules, and keeping test ads out of production.</p></div>
+        <div class="post-card soon reveal d1"><span class="when">Coming soon</span><h3>Eleven years of Android, five teams</h3><p>What an agency, a travel app, a logistics platform, a consumer platform and a bank each taught me.</p></div>
+        <div class="post-card soon reveal d2"><span class="when">Coming soon</span><h3>How I build apps with AI agents</h3><p>Instruction files, reusable skills, a second model for the grunt work, and the guardrails that keep it honest.</p></div>
+        {%- endif %}
+      </div>
+      <a class="writing-more reveal" href="/blog/">All writing →</a>
+    </div>
+  </section>
+
   <!-- CONTACT -->
   <section class="contact" id="contact">
     <div class="wrap">
-      <div class="sec-label reveal"><b>05</b> — Contact</div>
+      <div class="sec-label reveal"><b>07</b> — Contact</div>
       <h2 class="reveal d1">Let's build something<br>that <em>scales.</em></h2>
       <p class="reveal d2">Always happy to talk Android platform architecture, mobile performance, or a new opportunity.</p>
       <div class="cta-row reveal d3">
