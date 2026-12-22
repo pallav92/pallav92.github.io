@@ -7,7 +7,7 @@ layout: null
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pallav Srivastava — Staff Android Engineer</title>
-<meta name="description" content="Pallav Srivastava — Staff Engineer focused on Android platform, architecture and performance. 11+ years building mobile products used by 25M+ people, plus seven apps of my own on Google Play.">
+<meta name="description" content="Pallav Srivastava — Staff Engineer focused on Android platform, architecture and performance. 11+ years building mobile products used by 25M+ people, plus eight apps of my own on Google Play.">
 <meta name="author" content="Pallav Srivastava">
 <meta property="og:title" content="Pallav Srivastava — Staff Android Engineer">
 <meta property="og:description" content="Android platform, architecture & performance. 11+ years, 25M+ users reached.">
@@ -225,7 +225,7 @@ layout: null
   }
   .play-link:hover { border-color: var(--ink-3); background: var(--bg-soft); }
   .play-link svg { width: 15px; height: 15px; }
-  .app-more { border-style: dashed; background: transparent; justify-content: center; }
+  .app-more { grid-column: 1 / -1; border-style: dashed; background: transparent; justify-content: center; }
   .app-more h3 { margin: 6px 0 12px; }
   .app-more:hover .play-link { border-color: var(--ink-3); background: var(--bg-soft); }
 
@@ -404,7 +404,7 @@ layout: null
 <pre class="code"><span class="k">object</span> <span class="t">Pallav</span> : <span class="t">StaffEngineer</span> {
   <span class="k">override val</span> <span class="p">experience</span> = <span class="n">11</span>.years
   <span class="k">override val</span> <span class="p">reach</span> = <span class="n">25_000_000</span>.users
-  <span class="k">override val</span> <span class="p">shipped</span> = <span class="n">7</span>.apps <span class="c">// all solo</span>
+  <span class="k">override val</span> <span class="p">shipped</span> = <span class="n">8</span>.apps <span class="c">// all solo</span>
   <span class="k">override val</span> <span class="p">surfaces</span> = setOf(
     <span class="t">Phone</span>, <span class="t">Tablet</span>, <span class="t">TV</span>
   )
@@ -423,7 +423,7 @@ layout: null
       <div class="stats reveal">
         <div class="stat"><b data-count="11" data-suffix="+">11+</b><span>Years building for Android</span></div>
         <div class="stat"><b data-count="25" data-suffix="M+">25M+</b><span>Users reached by apps I've shipped</span></div>
-        <div class="stat"><b data-count="7" data-suffix="">7</b><span>Apps of my own, live on Google Play</span></div>
+        <div class="stat"><b data-count="8" data-suffix="">8</b><span>Apps of my own, live on Google Play</span></div>
         <div class="stat"><b data-count="8" data-suffix="">8</b><span>More apps in the works</span></div>
         <div class="stat"><b data-count="5" data-suffix="">5</b><span>Teams, from agency to fintech</span></div>
       </div>
@@ -487,7 +487,7 @@ layout: null
 
         <a class="card wide reveal d1" href="#projects">
           <div class="ix"><span>INDEPENDENT</span><span>NOW</span></div>
-          <h3>Seven apps, one engineer</h3>
+          <h3>Eight apps, one engineer</h3>
           <p>Games, kids' apps and a finance tracker, each taken from idea to Google Play on my own: design, architecture, code, store listing and release, with AI agents as my team.</p>
           <div class="tags"><span class="tag">Indie</span><span class="tag">Games</span><span class="tag">AI-assisted</span></div>
         </a>
@@ -503,7 +503,7 @@ layout: null
           <div class="sec-label reveal"><b>02</b> — Side projects</div>
           <h2 class="reveal d1">Things I build <em>for myself.</em></h2>
         </div>
-        <p class="sec-note reveal d2">Seven apps live on Google Play, each built solo end to end: design, architecture, code and release.</p>
+        <p class="sec-note reveal d2">Eight apps live on Google Play, each built solo end to end: design, architecture, code and release.</p>
       </div>
 
       <div class="apps">
@@ -598,8 +598,21 @@ layout: null
           </div>
         </article>
 
-        <a class="app app-more reveal d1" href="https://play.google.com/store/apps/developer?id=Pallav+Srivastava" target="_blank" rel="noopener">
-          <div class="app-kicker">Developer page</div>
+        <article class="app reveal d1">
+          <div class="app-head">
+            <img class="app-icon" src="assets/apps/paperglider.png" alt="" width="64" height="64" loading="lazy">
+            <div><div class="app-kicker">Casual</div><h3>Paper Glider</h3></div>
+          </div>
+          <p>A calm, hand-crafted flying game. Tilt your phone to steer a paper glider, climb on rising gusts and slip past crows, gulls and eagles to carry letters to the people waiting for them. Nine worlds, a fresh challenge every day and an endless mode, and it doubles as a screensaver.</p>
+          <div class="app-foot">
+            <div class="tags"><span class="tag">Compose Canvas</span><span class="tag">Tilt controls</span><span class="tag">Daily seed</span></div>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.paperglider.app" target="_blank" rel="noopener">Google Play
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          </div>
+        </article>
+
+        <a class="app app-more reveal" href="https://play.google.com/store/apps/developer?id=Imli+Ka+Dana+Studios" target="_blank" rel="noopener">
+          <div class="app-kicker">Imli Ka Dana Studios</div>
           <h3>See them all <em>on Google Play</em></h3>
           <p>Every app I've shipped, in one place. More are in testing and on the way.</p>
           <div class="app-foot"><span class="play-link">Open Google Play <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span></div>
