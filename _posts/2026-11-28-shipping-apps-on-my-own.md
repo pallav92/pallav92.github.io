@@ -53,7 +53,7 @@ LaunchedEffect(engine) {
 
 There are trade-offs. A variable time step like this is simple and smooth, but physics can behave slightly differently at different frame rates. Physics-heavy games often use a fixed time step instead, as Glenn Fiedler explains in [Fix Your Timestep!](https://gafferongames.com/post/fix_your_timestep/). For a dodge game, simple wins.
 
-What you give up compared with an engine is the free stuff: collision, particles, a scene editor. For a small game that's a few hundred lines you'd want to understand anyway. What you gain is one toolkit for everything, a smaller app, and the fact that everything I know about Compose performance from my day job applies directly.
+What you give up compared with an engine is the free stuff: collision, particles, a scene editor. For a small game that's a few hundred lines you'd want to understand anyway. What you gain is one toolkit for everything, a smaller app, and the fact that everything I already know about Compose performance applies directly.
 
 ## Feel comes from a handful of numbers
 

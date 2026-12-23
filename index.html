@@ -6,11 +6,11 @@ layout: null
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pallav Srivastava — Staff Android Engineer</title>
-<meta name="description" content="Pallav Srivastava — Staff Engineer focused on Android platform, architecture and performance. 11+ years building mobile products used by 25M+ people, plus eight apps of my own on Google Play.">
+<title>Pallav Srivastava — Android Engineer</title>
+<meta name="description" content="Pallav Srivastava — Android engineer with 11+ years of experience. I design, build and ship my own apps, with eight live on Google Play.">
 <meta name="author" content="Pallav Srivastava">
-<meta property="og:title" content="Pallav Srivastava — Staff Android Engineer">
-<meta property="og:description" content="Android platform, architecture & performance. 11+ years, 25M+ users reached.">
+<meta property="og:title" content="Pallav Srivastava — Android Engineer">
+<meta property="og:description" content="I design, build and ship my own Android apps. Eight live on Google Play.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://pallav92.github.io/">
 <meta name="theme-color" content="#0c0d0f">
@@ -162,7 +162,7 @@ layout: null
 
   /* ---------- stats ---------- */
   .stats {
-    display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
     margin-top: 72px;
   }
   .stat { padding: 28px 18px 26px; border-right: 1px solid var(--line); }
@@ -179,30 +179,10 @@ layout: null
   h2 em { font-style: italic; color: var(--ink-2); }
   .sec-note { max-width: 380px; color: var(--ink-2); font-size: 15.5px; margin: 0; }
 
-  /* ---------- impact cards ---------- */
-  .cards { display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; }
-  .card {
-    grid-column: span 2; position: relative; background: var(--bg-elev); border: 1px solid var(--line); border-radius: var(--radius);
-    padding: 28px 26px 26px; display: flex; flex-direction: column; overflow: hidden;
-    transition: transform .35s cubic-bezier(.2,.8,.2,1), border-color .3s, box-shadow .35s;
-  }
-  .card:hover { transform: translateY(-4px); border-color: var(--ink-3); box-shadow: var(--shadow); }
-  .card.wide { grid-column: span 3; }
-  .card .ix { font-family: var(--mono); font-size: 12px; color: var(--ink-3); display: flex; justify-content: space-between; }
-  .card h3 { font-family: var(--serif); font-weight: 400; font-size: 29px; line-height: 1.1; letter-spacing: -.01em; margin: 26px 0 12px; }
-  .card p { color: var(--ink-2); font-size: 15px; margin: 0 0 22px; }
+  /* ---------- tags ---------- */
   .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
   .tag { font-family: var(--mono); font-size: 11.5px; padding: 5px 10px; border-radius: 999px; background: var(--bg-soft); color: var(--ink-2); border: 1px solid var(--line); }
 
-
-  /* surfaces */
-  .surfaces { display: flex; gap: 10px; align-items: end; margin: 4px 0 22px; height: 64px; }
-  .dev { border: 1.5px solid var(--ink-3); border-radius: 6px; position: relative; }
-  .dev.tv { width: 92px; height: 54px; border-radius: 4px; }
-  .dev.tv::after { content: ""; position: absolute; left: 50%; bottom: -8px; width: 26px; height: 2px; background: var(--ink-3); transform: translateX(-50%); }
-  .dev.tab { width: 52px; height: 64px; }
-  .dev.phone { width: 30px; height: 56px; border-radius: 7px; }
-  .dev::before { content: ""; position: absolute; inset: 4px; border-radius: 3px; background: linear-gradient(135deg, var(--accent-soft), transparent); }
 
   /* ---------- more apps ---------- */
   .apps { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
@@ -241,7 +221,7 @@ layout: null
   .ai-foot a, .writing-more { color: var(--ink); border-bottom: 1px solid var(--accent); }
 
   /* ---------- writing ---------- */
-  .posts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .posts { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
   .post-card {
     background: var(--bg-elev); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; display: flex; flex-direction: column;
     transition: transform .35s cubic-bezier(.2,.8,.2,1), border-color .3s, box-shadow .35s;
@@ -252,24 +232,6 @@ layout: null
   .post-card h3 { font-family: var(--serif); font-weight: 400; font-size: 27px; line-height: 1.12; letter-spacing: -.01em; margin: 18px 0 10px; }
   .post-card p { color: var(--ink-2); font-size: 15px; margin: 0; }
   .writing-more { display: inline-block; margin-top: 28px; font-size: 15px; font-weight: 500; }
-
-  /* ---------- experience ---------- */
-  .xp { border-top: 1px solid var(--line); }
-  .xp-item { display: grid; grid-template-columns: 220px 1fr; gap: 40px; padding: 38px 0; border-bottom: 1px solid var(--line); }
-  .xp-when { font-family: var(--mono); font-size: 13px; color: var(--ink-3); padding-top: 8px; }
-  .xp-when .loc { display: block; margin-top: 6px; }
-  .xp-co { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
-  .xp-co h3 { font-family: var(--serif); font-weight: 400; font-size: 36px; letter-spacing: -.015em; margin: 0; line-height: 1.1; }
-  .xp-role { font-size: 15px; color: var(--accent); font-weight: 500; margin: 6px 0 14px; }
-  .xp-role + .xp-role { margin-top: 26px; }
-  .xp ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 9px; }
-  .xp li { position: relative; padding-left: 22px; color: var(--ink-2); font-size: 15.5px; }
-  .xp li::before { content: ""; position: absolute; left: 0; top: .72em; width: 10px; height: 1px; background: var(--ink-3); }
-  .xp li strong { color: var(--ink); font-weight: 500; }
-  .xp-toggle { margin-top: 18px; font-family: var(--mono); font-size: 12.5px; color: var(--ink-2); background: none; border: 0; padding: 0; cursor: pointer; display: inline-flex; gap: 8px; align-items: center; }
-  .xp-toggle:hover { color: var(--ink); }
-  .xp-more { display: none; }
-  .xp-more.open { display: block; }
 
   /* ---------- skills ---------- */
   .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
@@ -321,7 +283,6 @@ layout: null
   @media (max-width: 1000px) {
     .hero-grid { grid-template-columns: 1fr; gap: 48px; }
     .code-card { max-width: 520px; }
-    .card, .card.wide { grid-column: span 3; }
     .skills { grid-template-columns: 1fr 1fr; }
     .posts { grid-template-columns: 1fr; }
   }
@@ -338,14 +299,8 @@ layout: null
     .stat:last-child { grid-column: 1 / -1; border-bottom: 0; border-right: 0 !important; }
     section { padding-top: 80px; }
     .sec-head { margin-bottom: 32px; }
-    .cards { grid-template-columns: 1fr; }
-    .card, .card.wide { grid-column: auto; }
     .apps { grid-template-columns: 1fr; }
     .app { padding: 24px 20px 20px; }
-    .xp-item { grid-template-columns: 1fr; gap: 10px; padding: 30px 0; }
-    .xp-when { padding-top: 0; }
-    .xp-when .loc { display: inline; margin: 0 0 0 8px; }
-    .xp-co h3 { font-size: 30px; }
     .skills { grid-template-columns: 1fr; }
     .ai { grid-template-columns: 1fr; }
     .ai-item, .ai-item:nth-child(2n) { padding: 26px 0; border-left: 0; grid-template-columns: 48px 1fr; gap: 12px; }
@@ -366,10 +321,8 @@ layout: null
   <div class="wrap">
     <a href="#top" class="brand" aria-label="Pallav Srivastava, home"><span class="mark">PS</span><span>Pallav Srivastava</span></a>
     <nav class="nav-links" aria-label="Primary">
-      <a href="#work">Impact</a>
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
-      <a href="#ai">AI</a>
+      <a href="#projects">Apps</a>
+      <a href="#ai">How I build</a>
       <a href="/blog/">Writing</a>
       <a href="#contact" class="keep">Contact</a>
       <button class="icon-btn" id="themeBtn" aria-label="Toggle color theme">
@@ -386,14 +339,14 @@ layout: null
     <div class="wrap">
       <div class="hero-grid">
         <div>
-          <span class="eyebrow reveal"><span class="dot"></span>Staff Engineer · Android Platform</span>
-          <h1 class="hero-title reveal d1">I build Android platforms that <em>scale</em> to millions.</h1>
+          <span class="eyebrow reveal"><span class="dot"></span>Android Engineer · Indie app maker</span>
+          <h1 class="hero-title reveal d1">I take Android apps from idea to <em>Google Play.</em></h1>
           <p class="hero-sub reveal d2">
-            Engineering leader with <strong>11+ years</strong> building mobile platforms across phone, tablet and TV —
-            leading multi-team execution, modernizing architecture, and shipping products to <strong>25M+ users</strong> worldwide.
+            Android engineer with <strong>11+ years</strong> of experience and a love for clean architecture and fast, polished apps.
+            I design, build and ship <strong>my own games and apps</strong>, with AI agents as my team.
           </p>
           <div class="cta-row reveal d3">
-            <a class="btn primary" href="#work">See my work
+            <a class="btn primary" href="#projects">See my apps
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
             <a class="btn" href="#contact">Get in touch</a>
           </div>
@@ -401,9 +354,8 @@ layout: null
         <div class="reveal d2">
           <div class="code-card" aria-label="Kotlin snippet describing Pallav">
             <div class="code-head"><i></i><i></i><i></i><span>Pallav.kt</span></div>
-<pre class="code"><span class="k">object</span> <span class="t">Pallav</span> : <span class="t">StaffEngineer</span> {
+<pre class="code"><span class="k">object</span> <span class="t">Pallav</span> : <span class="t">AndroidEngineer</span> {
   <span class="k">override val</span> <span class="p">experience</span> = <span class="n">11</span>.years
-  <span class="k">override val</span> <span class="p">reach</span> = <span class="n">25_000_000</span>.users
   <span class="k">override val</span> <span class="p">shipped</span> = <span class="n">8</span>.apps <span class="c">// all solo</span>
   <span class="k">override val</span> <span class="p">surfaces</span> = setOf(
     <span class="t">Phone</span>, <span class="t">Tablet</span>, <span class="t">TV</span>
@@ -422,85 +374,18 @@ layout: null
 
       <div class="stats reveal">
         <div class="stat"><b data-count="11" data-suffix="+">11+</b><span>Years building for Android</span></div>
-        <div class="stat"><b data-count="25" data-suffix="M+">25M+</b><span>Users reached by apps I've shipped</span></div>
         <div class="stat"><b data-count="8" data-suffix="">8</b><span>Apps of my own, live on Google Play</span></div>
         <div class="stat"><b data-count="8" data-suffix="">8</b><span>More apps in the works</span></div>
-        <div class="stat"><b data-count="5" data-suffix="">5</b><span>Teams, from agency to fintech</span></div>
       </div>
     </div>
   </div>
-
-  <!-- IMPACT -->
-  <section id="work">
-    <div class="wrap">
-      <div class="sec-head">
-        <div>
-          <div class="sec-label reveal"><b>01</b> — Selected impact</div>
-          <h2 class="reveal d1">A highlight from <em>every team.</em></h2>
-        </div>
-        <p class="sec-note reveal d2">From client apps at an agency to travel, logistics, consumer platforms and banking, plus the apps I now build on my own.</p>
-      </div>
-
-      <div class="cards">
-        <article class="card wide reveal">
-          <div class="ix"><span>ASPORA</span><span>2026</span></div>
-          <h3>Banking for the global Indian</h3>
-          <p>Led Android engineering for NRE/NRO banking, driving architecture and delivery while cutting build times and improving cold-start performance.</p>
-          <div class="tags"><span class="tag">Fintech</span><span class="tag">Cold start</span><span class="tag">Build speed</span></div>
-        </article>
-
-        <article class="card wide reveal d1">
-          <div class="ix"><span>GLANCE · INMOBI</span><span>2021 — 2026</span></div>
-          <h3>GlanceAI: from monolith to platform</h3>
-          <p>Owned the technical strategy and roadmap. Re-architected the app into a multi-module platform on a Gradle build graph, built ads infrastructure on VAST and OpenRTB, and slimmed memory and APK size for low-end devices.</p>
-          <div class="tags"><span class="tag">Modularization</span><span class="tag">VAST · OpenRTB</span><span class="tag">Performance</span></div>
-        </article>
-
-        <article class="card reveal">
-          <div class="ix"><span>GLANCE · INMOBI</span><span>MULTI-SURFACE</span></div>
-          <h3>One product, every screen</h3>
-          <div class="surfaces" aria-hidden="true"><div class="dev tv"></div><div class="dev tab"></div><div class="dev phone"></div></div>
-          <p>Led OEM integrations to launch Glance on Mobile, TV and Tablet, with showcases at MWC, NAB and Waves.</p>
-          <div class="tags"><span class="tag">Android TV</span><span class="tag">OEM</span></div>
-        </article>
-
-        <article class="card reveal d1">
-          <div class="ix"><span>BLACKBUCK</span><span>2018 — 2021</span></div>
-          <h3>Trusted identity for India's trucking network</h3>
-          <p>Architected a Truecaller-style verification SDK and folded a standalone app into a modular SDK, across logistics apps with 5M+ installs.</p>
-          <div class="tags"><span class="tag">Identity SDK</span><span class="tag">Modular SDK</span></div>
-        </article>
-
-        <article class="card reveal d2">
-          <div class="ix"><span>YATRA</span><span>2017 — 2018</span></div>
-          <h3>Booking flows at travel scale</h3>
-          <p>Owned the Flights and Hotels booking flows in an app with 10M+ installs, moved it from MVP to MVVM, and shipped UX changes that lifted engagement and referrals.</p>
-          <div class="tags"><span class="tag">Travel</span><span class="tag">MVVM</span></div>
-        </article>
-
-        <article class="card wide reveal">
-          <div class="ix"><span>ALGOWORKS</span><span>2015 — 2017</span></div>
-          <h3>Six apps, six different clients</h3>
-          <p>Where I learned to ship: six production Android apps across very different client domains, each with its own users, deadlines and constraints.</p>
-          <div class="tags"><span class="tag">Client delivery</span><span class="tag">6 apps shipped</span></div>
-        </article>
-
-        <a class="card wide reveal d1" href="#projects">
-          <div class="ix"><span>INDEPENDENT</span><span>NOW</span></div>
-          <h3>Eight apps, one engineer</h3>
-          <p>Games, kids' apps and a finance tracker, each taken from idea to Google Play on my own: design, architecture, code, store listing and release, with AI agents as my team.</p>
-          <div class="tags"><span class="tag">Indie</span><span class="tag">Games</span><span class="tag">AI-assisted</span></div>
-        </a>
-      </div>
-    </div>
-  </section>
 
   <!-- PROJECT -->
   <section id="projects">
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <div class="sec-label reveal"><b>02</b> — Side projects</div>
+          <div class="sec-label reveal"><b>01</b> — Apps</div>
           <h2 class="reveal d1">Things I build <em>for myself.</em></h2>
         </div>
         <p class="sec-note reveal d2">Eight apps live on Google Play, each built solo end to end: design, architecture, code and release.</p>
@@ -626,7 +511,7 @@ layout: null
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <div class="sec-label reveal"><b>03</b> — How I build</div>
+          <div class="sec-label reveal"><b>02</b> — How I build</div>
           <h2 class="reveal d1">AI does the typing. <em>I'm still the engineer.</em></h2>
         </div>
         <p class="sec-note reveal d2">How I take apps from idea to Google Play on my own without lowering the bar. About half of the 800+ commits across my own apps were written together with Claude Code.</p>
@@ -657,105 +542,12 @@ layout: null
     </div>
   </section>
 
-  <!-- EXPERIENCE -->
-  <section id="experience">
-    <div class="wrap">
-      <div class="sec-head">
-        <div>
-          <div class="sec-label reveal"><b>04</b> — Experience</div>
-          <h2 class="reveal d1">Eleven years, <em>five teams.</em></h2>
-        </div>
-        <p class="sec-note reveal d2">From client delivery to platform leadership: a career spent making Android codebases scale.</p>
-      </div>
-
-      <div class="xp">
-        <div class="xp-item reveal">
-          <div class="xp-when">Jun 2026 — Aug 2026<span class="loc">Bangalore</span></div>
-          <div>
-            <div class="xp-co"><h3>Aspora</h3></div>
-            <div class="xp-role">Staff Engineer — Android</div>
-            <ul>
-              <li>Led Android engineering for <strong>NRE/NRO banking initiatives</strong>, driving architecture and product delivery.</li>
-              <li>Improved developer productivity through <strong>build-time optimizations</strong> across the codebase.</li>
-              <li>Improved <strong>cold-start performance</strong> to speed up app launch.</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="xp-item reveal">
-          <div class="xp-when">Sep 2021 — May 2026<span class="loc">Bangalore</span></div>
-          <div>
-            <div class="xp-co"><h3>Glance — InMobi Group</h3></div>
-            <div class="xp-role">Senior Technical Lead — SDE 4</div>
-            <ul>
-              <li>Owned technical strategy and the end-to-end roadmap for <strong>GlanceAI</strong>.</li>
-              <li>Led an <strong>8-member Android org</strong> across architecture, delivery, hiring, mentorship and engineering standards.</li>
-              <li>Architected the migration from monolith to a <strong>multi-module platform</strong> with a Gradle build graph.</li>
-              <li>Designed monetization infrastructure on <strong>VAST + OpenRTB</strong>.</li>
-              <li>Cut the app's <strong>memory footprint</strong> and <strong>APK size</strong> for low-end devices.</li>
-              <li>Drove SDK-level partnerships with <strong>Google and Airtel</strong>.</li>
-            </ul>
-            <div class="xp-more" id="glance-more">
-              <div class="xp-role">Technical Lead — SDE 3</div>
-              <ul>
-                <li>Led OEM integrations and launched Glance on <strong>Mobile, TV and Tablet</strong>.</li>
-                <li>Built flavor-based environments powering <strong>16+ global demos</strong>.</li>
-                <li>Delivered showcases at <strong>MWC, NAB and Waves</strong> with Product and Design.</li>
-                <li>Moved the team to <strong>MVVM, Jetpack Compose</strong> and modern DI.</li>
-                <li>Laid the foundations for GlanceAI's shift to a platform-first product.</li>
-              </ul>
-            </div>
-            <button class="xp-toggle" data-target="glance-more" aria-expanded="false" aria-controls="glance-more">+ Earlier role: Technical Lead — SDE 3</button>
-          </div>
-        </div>
-
-        <div class="xp-item reveal">
-          <div class="xp-when">Oct 2018 — Sep 2021<span class="loc">Bangalore</span></div>
-          <div>
-            <div class="xp-co"><h3>Blackbuck</h3></div>
-            <div class="xp-role">Senior Software Engineer — Android</div>
-            <ul>
-              <li>Built and scaled logistics apps to <strong>5M+ installs</strong>, digitizing trucking at scale.</li>
-              <li>Architected a <strong>Truecaller-like verification SDK</strong> for trusted identity across the platform.</li>
-              <li>Migrated a standalone app into a <strong>modular SDK</strong>, reducing redundancy.</li>
-              <li>Led cross-app improvements in modularity, release velocity and long-term scalability.</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="xp-item reveal">
-          <div class="xp-when">Oct 2017 — Oct 2018<span class="loc">Bangalore</span></div>
-          <div>
-            <div class="xp-co"><h3>Yatra</h3></div>
-            <div class="xp-role">Software Engineer — Android · via Indecomm Global Services</div>
-            <ul>
-              <li>Owned Flights and Hotels booking flows in an app with <strong>10M+ installs</strong>.</li>
-              <li>Modernized architecture from <strong>MVP to MVVM</strong>.</li>
-              <li>Shipped UX improvements that lifted engagement and referral conversions.</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="xp-item reveal">
-          <div class="xp-when">Jun 2015 — Aug 2017<span class="loc">Delhi NCR</span></div>
-          <div>
-            <div class="xp-co"><h3>Algoworks</h3></div>
-            <div class="xp-role">Software Engineer — Android</div>
-            <ul>
-              <li>Built and delivered <strong>6 production Android apps</strong> across diverse client domains.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- SKILLS -->
   <section id="skills">
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <div class="sec-label reveal"><b>05</b> — Toolkit</div>
+          <div class="sec-label reveal"><b>03</b> — Toolkit</div>
           <h2 class="reveal d1">The stack I <em>reach for.</em></h2>
         </div>
         <p class="sec-note reveal d2">B.Tech in Computer Science, Inderprastha Engineering College (2011–2015).</p>
@@ -802,10 +594,10 @@ layout: null
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <div class="sec-label reveal"><b>06</b> — Writing</div>
+          <div class="sec-label reveal"><b>04</b> — Writing</div>
           <h2 class="reveal d1">Notes from <em>the build.</em></h2>
         </div>
-        <p class="sec-note reveal d2">On building games on my own, eleven years in Android, and working with AI.</p>
+        <p class="sec-note reveal d2">On building games on my own and working with AI.</p>
       </div>
 
       <div class="posts">
@@ -819,8 +611,7 @@ layout: null
         {%- endfor %}
         {%- else %}
         <div class="post-card soon reveal"><span class="when">Coming soon</span><h3>What shipping apps on my own taught me</h3><p>Games in Compose with no engine, the Play Store's closed-testing rules, and keeping test ads out of production.</p></div>
-        <div class="post-card soon reveal d1"><span class="when">Coming soon</span><h3>Eleven years of Android, five teams</h3><p>What an agency, a travel app, a logistics platform, a consumer platform and a bank each taught me.</p></div>
-        <div class="post-card soon reveal d2"><span class="when">Coming soon</span><h3>How I build apps with AI agents</h3><p>Instruction files, reusable skills, a second model for the grunt work, and the guardrails that keep it honest.</p></div>
+        <div class="post-card soon reveal d1"><span class="when">Coming soon</span><h3>How I build apps with AI agents</h3><p>Instruction files, reusable skills, a second model for the grunt work, and the guardrails that keep it honest.</p></div>
         {%- endif %}
       </div>
       <a class="writing-more reveal" href="/blog/">All writing →</a>
@@ -830,9 +621,9 @@ layout: null
   <!-- CONTACT -->
   <section class="contact" id="contact">
     <div class="wrap">
-      <div class="sec-label reveal"><b>07</b> — Contact</div>
+      <div class="sec-label reveal"><b>05</b> — Contact</div>
       <h2 class="reveal d1">Let's build something<br>that <em>scales.</em></h2>
-      <p class="reveal d2">Always happy to talk Android platform architecture, mobile performance, or a new opportunity.</p>
+      <p class="reveal d2">Always happy to talk Android, building apps on your own, or working with AI. Email or LinkedIn is the best way to reach me.</p>
       <div class="cta-row reveal d3">
         <a class="btn primary" href="mailto:pallav619@gmail.com">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="transform:none"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>
@@ -899,17 +690,6 @@ layout: null
   } else {
     document.querySelectorAll('.reveal').forEach((el) => el.classList.add('in'));
   }
-
-  // experience toggles
-  document.querySelectorAll('.xp-toggle').forEach((b) => {
-    const label = b.textContent;
-    b.addEventListener('click', () => {
-      const el = document.getElementById(b.dataset.target);
-      const open = el.classList.toggle('open');
-      b.setAttribute('aria-expanded', open);
-      b.textContent = open ? '− Hide earlier role' : label;
-    });
-  });
 
   document.getElementById('yr').textContent = new Date().getFullYear();
 </script>
